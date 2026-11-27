@@ -1,1 +1,1 @@
-<img width="256" height="256" alt="happy" src="https://github.com/user-attachments/assets/735a8b32-2d17-4843-a1db-deda7983607a" />
+<img width="256" height="256" alt="happy" src="[https://github.com/user-attachments/assets/735a8b32-2d17-4843-a1db-deda7983607a](https://github.com/srM4RC0S/isaac-react-your-code/blob/main/media/happy.webp)" />
